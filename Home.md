@@ -8,4 +8,7 @@ Interface .- permite la conectividad, es la conexion entre dos objetos, por medi
 * composicion.
 * herencia.- es una implementación de caracteristicas.
 
+is a === Herencia.
+
+has a === Composition.
 
